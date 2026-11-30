@@ -1,5 +1,19 @@
 [
   {
+    "date": "25 Nopember 2026",
+    "icon": "send",
+    "color": "green",
+    "tag": "Submission",
+    "content": "<strong>Paper 1 DSP: Submit Revisi (R1)</strong> - Revisi Paper 1 (<strong>Gwi+ODPS</strong>) disubmit ke Digital Signal Processing (DSP) sebagai <strong>DSP-D-26-02462R1</strong>, lebih awal dari batas editor 8 Desember 2026. Status di sistem editorial: <strong>Revision Submitted to Journal</strong> (25 Nopember 2026)."
+  },
+  {
+    "date": "22 Nopember 2026",
+    "icon": "fact_check",
+    "color": "cyan",
+    "tag": "Review & Feedback",
+    "content": "<strong>Tanggapan Catatan Promotor & Ceklist Akhir Revisi</strong> - Penyusunan tanggapan per butir atas catatan revisi Promotor dan Ko-promotor (Tanggapan_Revisi_Promotor_22Nopember2026), serta ceklist akhir dan audit angka naskah revisi, Supplementary, dan surat tanggapan untuk reviewer."
+  },
+  {
     "date": "20 Nopember 2026",
     "icon": "send",
     "color": "orange",

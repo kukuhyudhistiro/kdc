@@ -37,7 +37,7 @@
   },
   "9": {
    "dates": "8 Des",
-   "name": "Batas akhir dari editor (diundur)"
+   "name": "Batas akhir dari editor (diundur; revisi terkirim 25 Nov)"
   }
  },
  "rows": [
@@ -670,6 +670,60 @@
    "reviewer": "semua",
    "duration_s": null,
    "duration": ""
+  },
+  {
+   "kind": "tulis",
+   "end": "",
+   "outputs": "Tanggapan_Revisi_Promotor_22Nopember2026.docx",
+   "reviewer": "semua",
+   "duration_s": null,
+   "duration": "",
+   "phase": 6,
+   "phase_name": "Telaah Promotor & Ko-promotor",
+   "id": "TELAAH-1",
+   "activity": "Telaah draf revisi oleh Promotor dan Ko-promotor; tanggapan per butir atas catatan revisi promotor",
+   "title": "Telaah dan tanggapan catatan promotor",
+   "start": "2026-11-22",
+   "status": "selesai",
+   "result": "Tanggapan per butir atas catatan revisi Promotor dan Ko-promotor disusun (22 Nov)",
+   "finding": "Sesuai persetujuan promotor: judul dan akronim ODPS tetap, tidak ada dataset baru, analisis tambahan masuk Supplementary",
+   "ref": "Tanggapan_Revisi_Promotor_22Nopember2026.docx"
+  },
+  {
+   "kind": "analisis",
+   "end": "",
+   "outputs": "CEKLIST_Akhir_Revisi_22Nov2026.md",
+   "reviewer": "semua",
+   "duration_s": null,
+   "duration": "",
+   "phase": 7,
+   "phase_name": "Perbaikan akhir",
+   "id": "FINAL-1",
+   "activity": "Ceklist akhir dan audit naskah revisi, Supplementary, surat tanggapan, dan highlights",
+   "title": "Ceklist akhir revisi",
+   "start": "2026-11-22",
+   "status": "selesai",
+   "result": "Ceklist akhir revisi 22 Nov: berkas unggahan, audit angka, rujukan, dan abstrak diperiksa",
+   "finding": "",
+   "ref": "CEKLIST_Akhir_Revisi_22Nov2026.md"
+  },
+  {
+   "kind": "commit",
+   "end": "",
+   "outputs": "Submit Revision/DSP-D-26-02462_R1.pdf",
+   "reviewer": "semua",
+   "duration_s": null,
+   "duration": "",
+   "phase": 8,
+   "phase_name": "Unggah revisi",
+   "id": "UNGGAH-1",
+   "activity": "Pengunggahan revisi ke sistem editorial DSP oleh corresponding author",
+   "title": "Submit revisi DSP-D-26-02462R1",
+   "start": "2026-11-25",
+   "status": "selesai",
+   "result": "DSP-D-26-02462R1: Revision Submitted to Journal (25 Nov 2026)",
+   "finding": "Disubmit sebelum batas editor 8 Desember 2026",
+   "ref": "Submit Revision/bukti submit revisi.jpeg"
   }
  ]
 }
