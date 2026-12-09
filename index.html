@@ -1736,39 +1736,24 @@
 
 
             // --- Sidebar collapsible groups ---
-            const NAV_STATE_KEY = 'kdc.navGroups';
+            // Semua grup menu selalu mulai tertutup (collapsed); grup hanya terbuka saat diklik.
             const navGroups = document.querySelectorAll('.nav-group');
-            function loadNavState() {
-                try { return JSON.parse(localStorage.getItem(NAV_STATE_KEY)) || {}; } catch (e) { return {}; }
-            }
-            function saveNavState() {
-                const st = {};
-                navGroups.forEach(g => { st[g.dataset.group] = g.querySelector('.nav-group-toggle').getAttribute('aria-expanded') === 'true'; });
-                try { localStorage.setItem(NAV_STATE_KEY, JSON.stringify(st)); } catch (e) {}
-            }
+            try { localStorage.removeItem('kdc.navGroups'); } catch (e) {}
             function setGroupOpen(group, open) {
                 group.querySelector('.nav-group-toggle').setAttribute('aria-expanded', open ? 'true' : 'false');
                 group.querySelector('.nav-group-items').classList.toggle('hidden', !open);
             }
-            function expandGroupFor(targetId) {
-                const link = document.querySelector('.nav-group [data-target="' + targetId + '"]');
-                const group = link ? link.closest('.nav-group') : null;
-                if (group) { setGroupOpen(group, true); saveNavState(); }
-            }
             (function initNavGroups() {
-                const saved = loadNavState();
                 navGroups.forEach(g => {
-                    setGroupOpen(g, saved[g.dataset.group] === true);
+                    setGroupOpen(g, false);
                     g.querySelector('.nav-group-toggle').addEventListener('click', () => {
                         const open = g.querySelector('.nav-group-toggle').getAttribute('aria-expanded') !== 'true';
                         setGroupOpen(g, open);
-                        saveNavState();
                     });
                 });
             })();
 
             function setActiveSection(targetId, titleText, clickedLink, skipPush = false) {
-                expandGroupFor(targetId);
                 // Hide all sections
                 sections.forEach(sec => sec.classList.add('hidden'));
                 // Show target
