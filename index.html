@@ -149,6 +149,10 @@
         .nav-group-toggle[aria-expanded="true"] .nav-group-chevron { transform: rotate(180deg); }
         .nav-group-toggle { cursor: pointer; }
 
+        /* Agenda tabs: horizontal scroll on narrow screens, thin scrollbar */
+        .agenda-tabbar { scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+        .agenda-tabbar::-webkit-scrollbar { height: 4px; }
+
         /* Repository Card Line Clamp */
         .line-clamp-2 {
             display: -webkit-box;
@@ -824,20 +828,20 @@
                     </div>
                     
                     <!-- Tabs -->
-                    <div class="flex gap-2 mb-6 border-b border-gray-200 dark:border-gray-700">
-                        <button type="button" class="agenda-tab active px-4 py-3 font-semibold text-gray-700 dark:text-gray-300 border-b-2 border-kdcPrimary transition-colors" data-tab="proposal">
+                    <div class="agenda-tabbar flex gap-1 sm:gap-2 mb-6 border-b border-gray-200 dark:border-gray-700 overflow-x-auto overscroll-x-contain">
+                        <button type="button" class="agenda-tab active shrink-0 whitespace-nowrap px-3 py-3 font-semibold text-gray-700 dark:text-gray-300 border-b-2 border-kdcPrimary transition-colors" data-tab="proposal">
                             <span class="material-icons-outlined align-middle mr-2" style="display: inline;">school</span>
                             Proposal &amp; Seminar
                         </button>
-                        <button type="button" class="agenda-tab px-4 py-3 font-semibold text-gray-500 dark:text-gray-400 border-b-2 border-transparent hover:text-gray-700 dark:hover:text-gray-300 transition-colors" data-tab="revisi-dsp">
+                        <button type="button" class="agenda-tab shrink-0 whitespace-nowrap px-3 py-3 font-semibold text-gray-500 dark:text-gray-400 border-b-2 border-transparent hover:text-gray-700 dark:hover:text-gray-300 transition-colors" data-tab="revisi-dsp">
                             <span class="material-icons-outlined align-middle mr-2" style="display: inline;">edit_note</span>
                             Paper GWi+ODPS Revisi
                         </button>
-                        <button type="button" class="agenda-tab px-4 py-3 font-semibold text-gray-500 dark:text-gray-400 border-b-2 border-transparent hover:text-gray-700 dark:hover:text-gray-300 transition-colors" data-tab="paper2-agwi">
+                        <button type="button" class="agenda-tab shrink-0 whitespace-nowrap px-3 py-3 font-semibold text-gray-500 dark:text-gray-400 border-b-2 border-transparent hover:text-gray-700 dark:hover:text-gray-300 transition-colors" data-tab="paper2-agwi">
                             <span class="material-icons-outlined align-middle mr-2" style="display: inline;">verified</span>
                             Paper 2 A-GWi (JESA)
                         </button>
-                        <button type="button" class="agenda-tab px-4 py-3 font-semibold text-gray-500 dark:text-gray-400 border-b-2 border-transparent hover:text-gray-700 dark:hover:text-gray-300 transition-colors" data-tab="paper1">
+                        <button type="button" class="agenda-tab shrink-0 whitespace-nowrap px-3 py-3 font-semibold text-gray-500 dark:text-gray-400 border-b-2 border-transparent hover:text-gray-700 dark:hover:text-gray-300 transition-colors" data-tab="paper1">
                             <span class="material-icons-outlined align-middle mr-2" style="display: inline;">article</span>
                             Paper 1 (Inass Reject)
                         </button>
@@ -2067,6 +2071,7 @@
                             const panel = document.getElementById(t.dataset.tab + '-tab');
                             if (panel) panel.classList.toggle('hidden', !on);
                         });
+                        tab.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
                     });
                 });
 
