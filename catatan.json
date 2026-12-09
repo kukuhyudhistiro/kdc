@@ -1,5 +1,12 @@
 [
   {
+    "date": "10 Desember 2026",
+    "icon": "send",
+    "color": "green",
+    "tag": "Review & Feedback",
+    "content": "<strong>Draft Proposal Final Terkirim ke Promotor &amp; Ko-Promotor</strong> - Draft proposal disertasi (<strong>KG-Wavelet</strong>, PDF LaTeX, sesuai Pedoman Penulisan Disertasi PDIK UDINUS) dikirim untuk ditelaah, disertai tautan dokumentasi KDC (manuscript proposal, agenda, timeline, catatan harian). Konsultasi via Zoom bila diperlukan hingga proposal disetujui. Rencana: pendaftaran proposal <strong>sebelum akhir Desember 2026</strong>, Seminar Proposal <strong>Januari 2027</strong>."
+  },
+  {
     "date": "8 Desember 2026",
     "icon": "description",
     "color": "green",
