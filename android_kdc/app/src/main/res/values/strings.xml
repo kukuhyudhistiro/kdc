@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KDC</string>
+    <string name="error_title">Tidak dapat memuat KDC</string>
+    <string name="error_message">Periksa koneksi internet, lalu coba lagi.</string>
+    <string name="retry">Coba lagi</string>
+    <string name="offline_cached">Offline: menampilkan versi tersimpan terakhir</string>
+    <string name="no_app_to_open">Tidak ada aplikasi untuk membuka tautan ini</string>
+</resources>
