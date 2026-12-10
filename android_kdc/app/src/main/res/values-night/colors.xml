@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tailwind gray-900 / gray-200 / gray-400 (mode gelap web) -->
+    <color name="page_bg">#111827</color>
+    <color name="text_primary">#E5E7EB</color>
+    <color name="text_secondary">#9CA3AF</color>
+</resources>

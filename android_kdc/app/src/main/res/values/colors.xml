@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sama dengan kdcPrimary di versi web -->
+    <color name="kdc_primary">#1E3A8A</color>
+    <color name="kdc_accent">#3B82F6</color>
+    <!-- Tailwind gray-50 / gray-800 / gray-500 -->
+    <color name="page_bg">#F9FAFB</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+</resources>
