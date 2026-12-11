@@ -1,6 +1,13 @@
 [
   {
     "date": "10 Desember 2026",
+    "icon": "rate_review",
+    "color": "fuchsia",
+    "tag": "Revisi dari Promotor",
+    "content": "<strong>Review Promotor atas Draft Proposal</strong> - Catatan Promotor (10 Desember 2026) atas draft proposal KG-Wavelet:<br><strong>1. Usulan judul:</strong> <em>Pengembangan KG-Wavelet Berbasis Phase-Typed Boundary Map dan Selective Cascade untuk Segmentasi Objek Bersentuhan</em>. Judul ini menunjukkan langsung dua mekanisme yang diusulkan sebagai kebaruan dan menonjolkan kontribusi algoritmik di bidang Ilmu Komputer. <strong>PTBM</strong> dan <strong>selective cascade</strong> menjadi novelty, tetapi kebaruannya masih harus dibuktikan lewat kajian state of the art.<br><strong>2. Latar belakang:</strong> terlalu menonjolkan permasalahan jagung; perkuat masalah fundamental di bidang Ilmu Komputer.<br><strong>3. Research problem:</strong> lima permasalahan penelitian disatukan menjadi satu masalah utama yang terintegrasi.<br><strong>4. State of the art:</strong> tambahkan pembanding yang relevan, khususnya <em>phase congruency</em> dan <em>ridge-valley detection</em>.<br><strong>5. Dataset:</strong> 100 pasangan citra perlu diperkuat dengan data independen dan variasi objek yang lebih beragam. Usulan penulis: data independen diambil dari paper baseline atau referensi, berupa objek yang mirip atau sama-sama butiran (grain).<br><strong>6. Parameter kernel:</strong> jelaskan dasar pemilihan parameter kernel serta validitas perbandingan respons odd dan even yang berbeda orientasi.<br><strong>7. Uji statistik:</strong> gunakan uji kesetaraan atau non-inferiority untuk membuktikan kesetaraan akurasi cascade.<br><strong>8. Paling urgent, Framework KG-Wavelet:</strong> perjelas keterkaitan matematis antara Operator I, A, dan T agar tidak terkesan sebagai kumpulan metode terpisah."
+  },
+  {
+    "date": "10 Desember 2026",
     "icon": "send",
     "color": "green",
     "tag": "Review & Feedback",
