@@ -1,5 +1,12 @@
 [
   {
+    "date": "11 Desember 2026",
+    "icon": "rate_review",
+    "color": "violet",
+    "tag": "Revisi dari Promotor",
+    "content": "<strong>Review Ko-Promotor atas Draft Proposal</strong> - Catatan Ko-Promotor (11 Desember 2026) atas draft proposal KG-Wavelet:<br><strong>1. Judul:</strong> seirama dengan review Promotor (Prof. Nova).<br><strong>2. Central research problem:</strong> lima research problem dalam proposal masih terlihat sebagai lima permasalahan yang berdiri sendiri. Rumuskan satu <em>central research problem</em> yang menjadi payung seluruh penelitian.<br><strong>3. Research gap:</strong> proposal sudah tepat tidak mengklaim local energy, pasangan filter odd–even, phase congruency, dan automatic scale selection sebagai konsep baru; ini kekuatan proposal. Namun research gap masih cenderung berupa <em>application gap</em> (pendekatan tertentu belum diterapkan untuk pemisahan butir jagung). Pada jenjang doktoral, gap perlu diperkuat menjadi <strong>methodological gap</strong>: tunjukkan mengapa metode yang ada gagal, dalam kondisi apa kegagalan terjadi, dan bagaimana metode yang diusulkan mengatasinya."
+  },
+  {
     "date": "10 Desember 2026",
     "icon": "rate_review",
     "color": "fuchsia",
